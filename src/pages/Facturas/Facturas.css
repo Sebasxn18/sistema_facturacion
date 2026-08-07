@@ -1,0 +1,144 @@
+.facturas-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f6f8ff;
+}
+
+.facturas-main {
+  flex: 1;
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.facturas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+
+.facturas-header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 2.5vw, 3.4rem);
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.facturas-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.facturas-filter-group {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.filter-select {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-select label {
+  color: #475569;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.filter-select select {
+  min-width: 210px;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  background: #f8fafc;
+  padding: 14px 16px;
+  color: #0f172a;
+  font-size: 0.95rem;
+}
+
+.facturas-table-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 28px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.invoice-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #0f172a;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+}
+
+.icon-button--danger {
+  border-color: #fbbf24;
+  color: #b91c1c;
+}
+
+.icon-button--danger:hover {
+  background: #fef3c7;
+  border-color: #f59e0b;
+}
+
+.admin-mode-badge {
+  display: inline-flex;
+  margin-top: 10px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.icon-button:hover {
+  background: #eff6ff;
+  border-color: #c7d2fe;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 1150px) {
+  .facturas-main {
+    padding: 28px 24px;
+  }
+
+  .facturas-filters {
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 820px) {
+  .facturas-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-select select {
+    width: 100%;
+  }
+}

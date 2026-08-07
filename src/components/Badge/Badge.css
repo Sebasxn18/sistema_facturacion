@@ -1,0 +1,29 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.badge--green {
+  color: #047857;
+  background: rgba(16, 185, 129, 0.12);
+}
+
+.badge--orange {
+  color: #b45309;
+  background: rgba(251, 146, 60, 0.12);
+}
+
+.badge--red {
+  color: #b91c1c;
+  background: rgba(239, 68, 68, 0.12);
+}
+
+.badge--gray {
+  color: #475569;
+  background: rgba(148, 163, 184, 0.12);
+}

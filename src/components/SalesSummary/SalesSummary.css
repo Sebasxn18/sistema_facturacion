@@ -1,0 +1,40 @@
+.sales-summary-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 28px;
+  padding: 24px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sales-summary-header h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.sales-summary-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #475569;
+  font-size: 0.98rem;
+}
+
+.sales-summary-row strong {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.sales-summary-divider {
+  height: 1px;
+  background: #e2e8f0;
+  margin: 0 -24px;
+}
+
+.sales-summary-total {
+  font-size: 1.1rem;
+}

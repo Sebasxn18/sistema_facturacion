@@ -1,0 +1,154 @@
+.perfil-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f6f8ff;
+}
+
+.perfil-main {
+  width: 100%;
+  flex: 1;
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.perfil-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.perfil-header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 2.5vw, 3.4rem);
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.perfil-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 1rem;
+  max-width: 680px;
+}
+
+.perfil-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.perfil-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 28px;
+}
+
+.perfil-card__header {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.perfil-card__title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.perfil-card__title span {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.perfil-card__title h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.perfil-card__title p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.perfil-card__icon {
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: #eef2ff;
+  color: #2563eb;
+}
+
+.perfil-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.perfil-card__field {
+  display: grid;
+  gap: 10px;
+}
+
+.perfil-card__field label {
+  color: #475569;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.perfil-card__field input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 16px;
+  background: #f8fafc;
+  padding: 14px 16px;
+  color: #0f172a;
+  font-size: 0.95rem;
+}
+
+.perfil-card__field input:focus {
+  outline: none;
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.12);
+}
+
+.perfil-card__field input[readonly] {
+  background: #f8fafc;
+  color: #475569;
+}
+
+.perfil-card__actions {
+  margin-top: auto;
+}
+
+.perfil-action-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1150px) {
+  .perfil-main {
+    padding: 28px 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .perfil-grid {
+    grid-template-columns: 1fr;
+  }
+}

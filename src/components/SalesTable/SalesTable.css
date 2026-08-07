@@ -1,0 +1,36 @@
+.sales-table-wrapper {
+  overflow-x: auto;
+}
+
+.sales-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 620px;
+}
+
+.sales-table th,
+.sales-table td {
+  padding: 18px 20px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.sales-table thead th {
+  color: #1e293b;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.sales-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.sales-table td {
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.sales-table td:first-child {
+  font-weight: 600;
+  color: #0f172a;
+}
